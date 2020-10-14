@@ -7,3 +7,6 @@
 **编码压缩技术**
 
 **流媒体协议**
+
+**日记**
+* [2020/10/14 云游戏了解](https://github.com/follow-the-master/Media/wiki/CouldGame)
